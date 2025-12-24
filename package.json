@@ -1,0 +1,11 @@
+{
+  "name": "api-ddd",
+  "version": "1.0.0",
+  "description": "API profesional con DDD y Clean Architecture",
+  "main": "src/server.js",
+  "scripts": { "dev": "node src/server.js" },
+  "dependencies": {
+    "express": "^4.19.2",
+    "uuid": "^9.0.1"
+  }
+}
